@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+/* 
+linear gradient
+radial gradient
+
+*/
+
+:root{
+    --x:100px;
+    --y: 100px;
+
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    border: 1px solid white;
+    background: radial-gradient(at var(--x) var(--y), red,blue);
+}
